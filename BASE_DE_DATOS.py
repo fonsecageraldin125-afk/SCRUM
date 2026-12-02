@@ -149,7 +149,7 @@ VALUES
 (
     'Director General',
     'DIRECTOR',
-    '9743',
+    '1234',
     'director'
 );
 '''
