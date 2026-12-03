@@ -808,7 +808,7 @@ class SistemaNezahualcoyotl:
             "Temas y apariencia",
             "Elige una identidad visual para el sistema. Cada tema se guarda en la cuenta activa y no modifica los datos de MySQL."
         )
-
+#Denise cambio colores 
         paletas = {
             "Institucional": (
                 "#F1F5F9", "#FFFFFF", "#0D3B66", "#1565C0", "#00A6C7",
