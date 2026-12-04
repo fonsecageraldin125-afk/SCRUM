@@ -761,7 +761,7 @@ class SistemaNezahualcoyotl:
             if conexion is not None:
                 conexion.rollback()
             messagebox.showwarning(
-                "No se guardó el tema",
+                "No se logro guardar el tema",
                 f"Los colores se aplicaron, pero no fue posible guardarlos en MySQL.\\n{error}"
             )
         finally:
@@ -816,7 +816,7 @@ class SistemaNezahualcoyotl:
             ),
             "Cyberpunk 2077": (
                 "#080B14", "#263449", "#182536", "#E4CF12", "#67EBF5",
-                "#FF3CAC", "#FFFFFF", "#D6E2F0", "#34465D"
+                "#F072B9", "#FFFFFF", "#D6E2F0", "#273F5F"
             ),
             "Océano": (
                 "#EAF4F8", "#FFFFFF", "#123B52", "#087EAB", "#27C2D1",
