@@ -811,11 +811,11 @@ class SistemaNezahualcoyotl:
 #Denise cambio colores 
         paletas = {
             "Institucional": (
-                "#F1F5F9", "#FFFFFF", "#0D3B66", "#1565C0", "#00A6C7",
-                "#A855F7", "#1E293B", "#64748B", "#FFFFFF"
+                "#F1F5F9", "#FFFFFF", "#0D3B66", "#27AAAA", "#00A6C7",
+                "#6ACEFC", "#1E293B", "#64748B", "#FFFFFF"
             ),
             "Cyberpunk 2077": (
-                "#080B14", "#263449", "#182536", "#FFE600", "#00F0FF",
+                "#080B14", "#263449", "#182536", "#E4CF12", "#67EBF5",
                 "#FF3CAC", "#FFFFFF", "#D6E2F0", "#34465D"
             ),
             "Océano": (
@@ -828,14 +828,14 @@ class SistemaNezahualcoyotl:
             ),
             "Atardecer": (
                 "#FFF3EA", "#FFFFFF", "#552C3B", "#D85B42", "#F29B62",
-                "#A84E83", "#402B32", "#8B7077", "#FFFAF6"
+                "#E79E16", "#402B32", "#8B7077", "#FFFAF6"
             ),
             "Violeta": (
                 "#F3EFFA", "#FFFFFF", "#34264F", "#7652B5", "#43BFC2",
                 "#D66BAA", "#30283D", "#82758F", "#FBF8FF"
             )
         }
-
+#paleta de colores
         tema_actual = None
         for nombre_tema, colores_tema in paletas.items():
             if tuple(self.colores_actuales) == tuple(colores_tema):
